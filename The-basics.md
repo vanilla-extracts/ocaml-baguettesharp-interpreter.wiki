@@ -6,7 +6,7 @@ Because yeah of course for it to be a _proper_ language instructions must be all
 Please note that only the parenthesis and quotes are check pre-compilation ( or pre-interpretation ) you'll receive errors at runtime.
 <br/><br/>
 # Keywords
-Since the last update keywords were added for labels and if ( and only in these situations !) and adopt the following syntax:
+Since the last update keywords were added for labels, gotos, and if ( and only in these situations !) and adopt the following syntax:
 ```basic
 LABEL "name"
 BEGIN
@@ -14,6 +14,7 @@ BEGIN
 ..
 ..
 END;
+GOTO "name";
 ```
 and 
 ```basic
@@ -37,3 +38,4 @@ Now it would be utterly uninteresting if the language was just that ( well it wo
 * Keyword `LABEL` is `ICECREAM`
 * Keyword `IF` is `SABLE`
 * Keyword `THEN` is `FRAMBOISIER`
+* Keyword `GOTO` is `PAINVIENNOIS`
