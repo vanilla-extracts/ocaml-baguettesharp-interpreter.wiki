@@ -22,7 +22,6 @@ The language includes IO on the **standard** output/input and in this section th
 * `QUATREQUART <string:name> <argument:value>` create a new variable with the index `name` and assign it the value `value`
 * `MADELEINE <string:name>` offer access to the variable of index `name` throw an exception if the index does not exist
 * `ECLAIR` read the standard input
-* `PAINVIENNOIS <int:a>` jump the program to the line `a`
 
 # Boolean algebra
 yeah i could have call this one "conditions" but it is cooler this way, as stated in Home, the operators are instructions too, they can throw a NON_COMPARABLE exception ( exception handling is not implemented and is not in the short term implementation ideas to do list )
@@ -36,4 +35,3 @@ yeah i could have call this one "conditions" but it is cooler this way, as state
 * `PAINDEPICE <argument:a> <argument:b>` returns `a||b`
 * `CREPE <argument:a> <argument:b>` returns a XOR b
 * `CHAUSSONAUXPOMMES <argument:a>` returns not a
-* `SABLE <bool:c> <int:a> <int:b>` jump to the `a`th line if `c` is true and to the `b`th line if not ( is analog to an `IF` )
