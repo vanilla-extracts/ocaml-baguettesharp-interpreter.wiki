@@ -28,3 +28,5 @@ The creation of string is still done by wrapping the text between quotes (PARISB
 * `CARROTCAKE <string>` converts the string into an integer
 * `GALETTEDESROIS <string>` converts the string into a floating point number
 * `FRANGIPANE <string>` converts the string into a boolean
+
+Examples are provided into the examples/turing.baguette file
