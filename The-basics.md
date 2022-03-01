@@ -33,6 +33,8 @@ Now it would be utterly uninteresting if the language was just that ( well it wo
 * The `)` is `CLAFOUTIS`
 * The `"` are `PARISBREST`
 * The `;` is _of course_ `BAGUETTE`
+* The `[` is `BABAAURHUM`
+* The `]` is `CHARLOTTEAUXFRAISES`
 * Keyword `BEGIN` is `MUFFIN`
 * Keyword `END` is `COOKIES`
 * Keyword `LABEL` is `ICECREAM`
