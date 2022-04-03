@@ -1,5 +1,5 @@
 # Syntax
-The syntax _is_ **really** easy to grasp let's see a line with a more.... natural language to represent the syntax                          
+The syntax _is_ **really** easy to grasp (for *the most part*) let's see a line with a more.... natural language to represent the syntax                          
 `PRINT ( ADD ( 1 2 3 ) );` So each line is an instruction, for this line the main instruction is `PRINT` which is... yeah it prints the arguments must be between parenthesis each separated by a blank character, the argument(s) for this instruction is `ADD ( 1 2 3 )` which is another instruction ! <br/>
 Because yeah of course for it to be a _proper_ language instructions must be allowed to be passed as arguments of another instruction, the instruction add, add the value of the number inside, now please note that the distinction between integers ( like 1 ) and floats ( like 1.3 ) _do_ exists because of the distinction existing in OCaml but the Baguette# interpreter does not care about the difference, the result is automatically converted to the most appropriate data type which is _int_ if the number is whole ( like 1, or 34. ) and float if the number is not ( like 3.14 ). The result of the `ADD` instruction is `6` which is then printed so the result of the line is the value 6 being printed.
 <br/>
