@@ -35,6 +35,8 @@ Now it would be utterly uninteresting if the language was just that ( well it wo
 * The `;` is _of course_ `BAGUETTE`
 * The `[` is `BABAAURHUM`
 * The `]` is `CHARLOTTEAUXFRAISES`
+* The `{` is `CRUMBLE`
+* The `}` is `SCHNECKENKUCHEN`
 * Keyword `BEGIN` is `MUFFIN`
 * Keyword `END` is `COOKIES`
 * Keyword `LABEL` is `ICECREAM`
